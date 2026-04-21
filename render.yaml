@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: aml-transaction-monitor
+    env: python
+    buildCommand: pip install --upgrade pip setuptools wheel && pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port 10000
