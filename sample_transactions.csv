@@ -1,0 +1,13 @@
+transaction_id,customer_id,account_id,timestamp,amount,transaction_type,country,merchant,channel
+T001,C101,A501,2026-04-20 10:00:00,9800,transfer,UAE,NA,online
+T002,C101,A501,2026-04-20 10:05:00,9900,transfer,UAE,NA,online
+T003,C101,A501,2026-04-20 10:09:00,9700,transfer,UAE,NA,online
+T004,C102,A502,2026-04-20 11:00:00,15000,wire,Russia,NA,branch
+T005,C103,A503,2026-04-20 12:00:00,200,purchase,Canada,Amazon,card
+T006,C103,A503,2026-04-20 12:03:00,250,purchase,Canada,Walmart,card
+T007,C103,A503,2026-04-20 12:07:00,220,purchase,Canada,BestBuy,card
+T008,C104,A504,2026-04-20 13:00:00,12000,wire,Syria,NA,online
+T009,C105,A505,2026-04-20 14:00:00,500,deposit,Canada,NA,branch
+T010,C105,A505,2026-04-20 14:05:00,11000,transfer,Canada,NA,online
+T011,C106,A506,2026-04-20 15:00:00,9950,transfer,Iran,NA,online
+T012,C106,A506,2026-04-20 15:06:00,9975,transfer,Iran,NA,online
